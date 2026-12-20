@@ -32,12 +32,8 @@ print(arr)
 
 ```
 ## Output
-```
-Updated Array:
-[[ 1 10  3]
- [ 4 20  6]
- [ 7 30  9]]
-```
+<img width="1557" height="472" alt="image" src="https://github.com/user-attachments/assets/912b3133-0e00-4bf1-bc02-c13ff45b1fa4" />
+
 ## Result
 Thus, the NumPy program to delete the second column and insert a new column at the same position in a 2D array is executed successfully.
 

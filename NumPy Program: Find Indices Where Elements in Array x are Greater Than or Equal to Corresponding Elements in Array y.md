@@ -28,10 +28,8 @@ print("Indices:", indices[0])
 
 ```
 ## Output
-```
-Indices: [1 2 3]
+<img width="1286" height="325" alt="image" src="https://github.com/user-attachments/assets/e5324d8c-2a47-436f-ae4b-929887d770f3" />
 
-```
 ## Result
 The indices where elements of array x are greater than or equal to the corresponding elements of array y are 1, 2, and 3.
 

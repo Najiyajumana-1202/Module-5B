@@ -40,14 +40,8 @@ print(df)
 
 ```
 ## Output
-```
-         name  score  attempts qualify
-a   Anastasia   12.5         1     yes
-b        Dima    9.0         3      no
-c   Katherine   16.5         2     yes
-d       James    NaN         3      no
+<img width="1392" height="537" alt="image" src="https://github.com/user-attachments/assets/589491db-5ce0-46d5-88b3-24c8e0693b7d" />
 
-```
 ## Result
 A Pandas DataFrame is successfully created from the dictionary with custom index labels a, b, c, and d.
 

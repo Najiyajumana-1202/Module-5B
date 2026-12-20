@@ -39,13 +39,8 @@ print(result)
 
 ```
 ## Output
-```
-Name  Age
-0   Arun   20
-1  Kumar   21
-0  Priya   19
-1  Divya   22
-```
+<img width="1236" height="512" alt="image" src="https://github.com/user-attachments/assets/5691ece7-33cf-48fc-a961-bc60ae36e155" />
+
 ## Result
 Thus, the Python program using Pandas to join two DataFrames along rows using pd.concat() with axis=0 was executed successfully.
 
